@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.xp3
+*.xp3.*
+*.dll
+*.exe
+*.ogg
+*.png
+*.jpg
+*.ks
+out/
